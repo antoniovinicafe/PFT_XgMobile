@@ -1,0 +1,7 @@
+# OS / OneDrive junk
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
